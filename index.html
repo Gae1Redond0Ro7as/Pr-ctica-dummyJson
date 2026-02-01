@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShopVerse</title>
+  <link rel="stylesheet" href="styles_index.css" />
+</head>
+<body>
+
+  <header>
+    <h1>ShopVerse</h1>
+
+    <div class="barra-busqueda">
+      <input type="text" id="searchInput" placeholder="Busca un producto o categoría..." />
+      <button id="searchBtn">Buscar</button>
+    </div>
+  </header>
+
+  <main>
+    <p id="resultsCount"></p>
+
+    <div class="grid-productos" id="productsGrid"></div>
+
+    <div id="loadingState">
+      <p>Cargando productos...</p>
+    </div>
+
+    <div id="emptyState" style="display: none;">
+      <p>No se encontraron productos. Intenta otra búsqueda.</p>
+      <button onclick="clearSearch()">Limpiar búsqueda</button>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025 ShopVerse | Datos de <a href="https://dummyjson.com" target="_blank">DummyJSON</a></p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
